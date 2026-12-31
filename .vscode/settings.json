@@ -1,0 +1,10 @@
+﻿{
+  "java.import.exclusions": [
+    "**/android/**"
+  ],
+  "java.configuration.updateBuildConfiguration": "disabled",
+  "files.watcherExclude": {
+    "**/android/**": true
+  },
+  "gradle.enableTasksExplorer": false
+}

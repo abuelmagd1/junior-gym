@@ -1,0 +1,61 @@
+name: junior_gym
+description: Junior Gym — subscription & membership management.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.3.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  intl: ^0.20.2
+  url_launcher: ^6.3.0
+  supabase_flutter: ^2.6.0
+  shared_preferences: ^2.3.2
+  flutter_secure_storage: ^9.2.4
+  path_provider: ^2.1.4
+  share_plus: ^10.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.1
+  flutter_native_splash: ^2.4.1
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/branding/junior_gym_logo.png
+    # Tajawal (SIL Open Font License, see google_fonts/OFL.txt) bundled so the
+    # app's font does not depend on downloading it from Google on first run;
+    # the google_fonts package uses files from this folder before the network.
+    - google_fonts/
+
+# Run: dart run flutter_launcher_icons
+# Generates Android + iOS launcher icons from the official JUNIOR GYM logo,
+# preserving proportions on a black background (no distortion, no crop of
+# the ring/text). Do not point this at a generic icon.
+flutter_launcher_icons:
+  android: true
+  ios: false   # this project has no ios/ folder; set back to true if you add iOS
+  image_path: "assets/branding/junior_gym_icon_source.png"
+  adaptive_icon_background: "#0E0E10"
+  adaptive_icon_foreground: "assets/branding/junior_gym_icon_source.png"
+  remove_alpha_ios: true
+
+# Run: dart run flutter_native_splash:create
+# One controlled use of the logo on the splash screen (§13 — do not overuse
+# the logo on every screen after this).
+flutter_native_splash:
+  ios: false
+  color: "#0E0E10"
+  image: "assets/branding/junior_gym_logo.png"
+  android_12:
+    color: "#0E0E10"
+    image: "assets/branding/junior_gym_logo.png"
+
